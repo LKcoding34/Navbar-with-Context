@@ -1,0 +1,49 @@
+.about-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  height: 100vh;
+}
+
+.dark-theme {
+  background-color: #000000;
+}
+
+.light-theme {
+  background-color: #ffffff;
+}
+
+.about-heading {
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .about-heading {
+    font-size: 50px;
+  }
+}
+
+.dark-theme-heading {
+  color: #ffffff;
+}
+
+.light-theme-heading {
+  color: #1e293b;
+}
+
+.about-image {
+  height: 170px;
+  width: 170px;
+}
+
+@media screen and (min-width: 768px) {
+  .about-image {
+    height: 220px;
+    width: 220px;
+  }
+}
